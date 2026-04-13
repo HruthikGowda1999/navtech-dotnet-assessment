@@ -1,0 +1,6 @@
+@NavtechAssessment.MockSource_HostAddress = http://localhost:5107
+
+GET {{NavtechAssessment.MockSource_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
